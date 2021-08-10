@@ -4,12 +4,12 @@
 * Limit users from liking or commenting when logged out
 * Users cannot access login or sign up while logged in
 
-2. Images
+2. Posts
 
 * Allow users to post images
-* Allow an index view of all of a user's images
-* Allow users to remove their own images
-* Allow users to edit their own images
+* Allow an index view of all of a user's posts
+* Allow users to remove their own posts
+* Allow users to edit their own posts
 
 3. Likes
 
