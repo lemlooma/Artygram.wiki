@@ -1,3 +1,5 @@
+![schema](https://i.imgur.com/BLGwH0O.png)
+
 ## Users 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
