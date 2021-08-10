@@ -18,3 +18,4 @@
 Read
 5. Photo Feed:
 * Filter Images where Image/UserId Follower Table for users followed by logged in user
+6. Bonus: Add song to user profile page
