@@ -24,17 +24,20 @@ This page displays a signup form.
 
 ### `/post/:id`
 
-This page displays a specific post and its details.
+This page displays a specific post and its details as well as the ability to delete a post if the logged-in user owns the post. This page also displays a comment section where you can view all comments, create a new comment, delete a comment posted by you, or update a comment posted by you. 
 
 > - GET /post/:id
+> - POST/post/:id
+> - DELETE /post/:id
 
+> - POST /post/:id/comments
+> - DELETE /post/:id/comments
 ***
 
 ### `/post/new`
 
 This page allows logged-in users to upload a new post on their page. Upon post, the user is redirected to the homepage - post displayed chronologically. 
 
-> - GET /post/new
 > - POST /post/new
 
 ***
