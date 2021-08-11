@@ -1,4 +1,4 @@
-# artgram Redux State
+# Artgram Redux State
 
 ```javascript
 {
