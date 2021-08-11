@@ -34,3 +34,13 @@
 * Deleting like ( Unliking) 
    -  As a logged-in user, I can delete that like by clicking the same button icon to unlike the post.
 
+## Followers
+* Following or Unfollowing a user
+   - As a logged-in user, I can choose to follow and unfollow any other user by going to their profile and clicking a button.
+* Viewing my followers
+   - As a logged-in user, I can view a list of my followers by going to my profile and clicking on the number of followers I have.
+* Viewing who I'm following
+   - As a logged-in user, I can view a list of who I am following by going to my profile and clicking on the number of users I am following.
+***
+
+***
