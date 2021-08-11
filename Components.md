@@ -9,11 +9,9 @@
 
 4. User 
    - Profile
-   -Followers
-   -Following
+   - Followers
+   - Following
   
-   
-   
 5. Posts
 
 6. Upload Post 
