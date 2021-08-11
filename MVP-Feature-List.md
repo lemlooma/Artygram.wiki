@@ -21,6 +21,7 @@
 * Display comments
 * Allow users to comment on images
 * Allow users to comment on their images 
+* Allow users to update/delete their own comments
 
 5. Followers
 
