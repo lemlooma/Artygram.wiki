@@ -1,5 +1,5 @@
-Welcome to ArtyGrams Wiki !
-
+# Welcome to ArtyGrams Wiki !
+A full-stack application clone of Instagram.
 
 ##  [Feature List](https://github.com/lemlooma/Artygram/wiki/MVP-Feature-List)
 
