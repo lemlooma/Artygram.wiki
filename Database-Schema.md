@@ -42,7 +42,7 @@
 ## Posts
 | column name | data type | details | 
 | ----------- | --------- | ------- | 
-| id.         | integer   | not null, primary key|
+| id          | integer   | not null, primary key|
 | caption     | string    | not null | 
 | userId      | string    | not null, unique | 
 | pic_url     | string    | not null | 
