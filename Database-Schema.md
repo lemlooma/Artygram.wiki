@@ -28,8 +28,8 @@
 | Column name | data type | details  |
 |  ----------| ----------|--------- |
 | id         | integer   | not null, primary key | 
-| user_id    | integer   | not null, unique, Foreign Key |
-| post_id    | integer   | not null, unique, Foreign Key |
+| user_id    | integer   | not null,  Foreign Key |
+| post_id    | integer   | not null, Foreign Key |
 | timestamp    | datetime  | not null | 
 | created_at | timestamp | not null | 
 | updated_at | timestamp | not null |
@@ -42,8 +42,8 @@
 |  -----------| ----------|--------- |
 | id          | integer   | not null, primary key | 
 | caption     | string    | not null | 
-| user_id     | integer   | not null, unique, Foreign Key |
-| post_id     | integer   | not null, unique, Foreign Key |
+| user_id     | integer   | not null,  Foreign Key |
+| post_id     | integer   | not null,  Foreign Key |
 | timestamp    | datetime  | not null | 
 | created_at  | timestamp | not null | 
 | updated_at  | timestamp | not null |
@@ -55,7 +55,7 @@
 | ----------- | --------- | ------- | 
 | id          | integer   | not null, primary key|
 | caption     | string    | not null | 
-| userId      | string    | not null, unique, Foreign Key | 
+| userId      | string    | not null, Foreign Key | 
 | pic_url     | string    | not null | 
 | timestamp    | datetime  | not null | 
 | created_at  | timestamp | not null | 
