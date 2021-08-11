@@ -14,7 +14,6 @@
 ## Followers 
 | Column name | data type | details  |
 |  ----------| ----------|--------- |
-| id         | integer   | not null, primary key | 
 | following_id    | integer   | not null, Foreign Key |
 | follower_id| integer   | not null, Foreign Key |
 | created_at | timestamp | not null | 
@@ -33,6 +32,7 @@
 | timestamp    | datetime  | not null | 
 | created_at | timestamp | not null | 
 | updated_at | timestamp | not null |
+
 * `user_id` references `Users` table
 * `post_id` references `Posts` table
 
@@ -55,7 +55,7 @@
 | ----------- | --------- | ------- | 
 | id          | integer   | not null, primary key|
 | caption     | string    | not null | 
-| userId      | string    | not null, Foreign Key | 
+| user_id      | string    | not null, Foreign Key | 
 | pic_url     | string    | not null | 
 | timestamp    | datetime  | not null | 
 | created_at  | timestamp | not null | 
