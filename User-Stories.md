@@ -34,6 +34,10 @@
 * Deleting like ( Unliking) 
    -  As a logged-in user, I can delete that like by clicking the same button icon to unlike the post.
 
+## Photo Feed
+* Read Photo feed
+   - As a logged-in user, I can view all my followers posts on the photo feed (located on the homepage).
+
 ## Followers
 * Following or Unfollowing a user
    - As a logged-in user, I can choose to follow and unfollow any other user by going to their profile and clicking a button.
