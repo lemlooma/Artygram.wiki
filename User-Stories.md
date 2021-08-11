@@ -28,3 +28,9 @@
    - On clicking delete, there is an alert pop-up asking if I am sure I’d like to delete this comment. I have the option of choosing to confirm or cancel. 
         > - On clicking confirm, the comment is deleted permanently, and the comment section is updated. 
         > - On clicking cancel, no changes are made and the pop-up window closes. 
+## Likes
+* Liking Post
+   - As a logged-in user, I can like a post by clicking the heart icon below the image.
+* Deleting like ( Unliking) 
+   -  As a logged-in user, I can delete that like by clicking the same button icon to unlike the post.
+
