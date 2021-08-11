@@ -13,6 +13,7 @@
 ## Followers 
 | Followers  | data type | details  |
 |  ----------| ----------|--------- |
+| id         | integer   | not null, primary key | 
 | user_id    | integer   | not null |
 | follower_id| integer   | not null |
 | created_at | timestamp | not null | 
@@ -22,8 +23,9 @@
  
 | Followers  | data type | details  |
 |  ----------| ----------|--------- |
-| user_id    | integer   | not null, unique |
-| post_id    | integer   | not null, unique |
+| id         | integer   | not null, primary key | 
+| user_id    | integer   | not null, unique, Foreign Key |
+| post_id    | integer   | not null, unique, Foreign Key |
 | timestamp    | datetime  | not null | 
 | created_at | timestamp | not null | 
 | updated_at | timestamp | not null |
