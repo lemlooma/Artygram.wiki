@@ -22,7 +22,7 @@
          password: 'password'
       },
    },
-   Followers: {
+   followers: {
       1: {
          following_id: 1, 
          follower_id: 2
@@ -36,7 +36,7 @@
          follower_id: 1
       },
    },
-   Likes: {
+   likes: {
       1: {
          id: 1,
          user_id: 1,
@@ -74,7 +74,7 @@
          timestamp:'08/11/2021'
       },
    },
-     Comments: {
+     comments: {
       1: {
          id: 1,
          caption: '',
@@ -118,7 +118,7 @@
          timestamp:'08/11/2021'
       },
    },
-    Posts: {
+    posts: {
       1: {
          id: 1,
          caption: '',
