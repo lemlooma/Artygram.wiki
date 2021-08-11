@@ -1,3 +1,16 @@
+## Posts
+* Create Posts
+  * As a logged-in user, I can create new posts that will be showed on the home page.
+
+* Reading Posts
+  * As a logged-in user, I can view posts that are created by other users.
+
+* Updating Posts
+  * As a logged-in user, I can click on the "Edit" button to make permanent changes to the post's caption that I created. 
+
+* Deleting Posts
+  * As a logged-in user, I can click on the "Delete" button to permanently delete a post I have posted.
+
 ## Comments 
 * Create Comments 
     - As a logged-in user, I can post comments on other users posts as well as my own 
