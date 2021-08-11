@@ -11,17 +11,20 @@
 | updated_at  | timestamp | not null | 
 
 ## Followers 
-| Followers  | data type | details  |
+| Column name | data type | details  |
 |  ----------| ----------|--------- |
 | id         | integer   | not null, primary key | 
-| user_id    | integer   | not null |
-| follower_id| integer   | not null |
+| user_id    | integer   | not null, Foreign Key |
+| follower_id| integer   | not null, Foreign Key |
 | created_at | timestamp | not null | 
 | updated_at | timestamp | not null |
 
+* `user_id` references `Users` table  
+* `follower_id` references `Users` table
+
 ## Likes
  
-| Followers  | data type | details  |
+| Column name | data type | details  |
 |  ----------| ----------|--------- |
 | id         | integer   | not null, primary key | 
 | user_id    | integer   | not null, unique, Foreign Key |
@@ -29,6 +32,9 @@
 | timestamp    | datetime  | not null | 
 | created_at | timestamp | not null | 
 | updated_at | timestamp | not null |
+* `user_id` references `Users` table
+* `post_id` references `Posts` table
+
 
 ## Comments
 | column name | data type | details  |
@@ -40,6 +46,8 @@
 | timestamp    | datetime  | not null | 
 | created_at  | timestamp | not null | 
 | updated_at  | timestamp | not null |
+* `user_id` references `Users` table
+* `post_id` references `Posts` table
 
 ## Posts
 | column name | data type | details | 
@@ -51,3 +59,4 @@
 | timestamp    | datetime  | not null | 
 | created_at  | timestamp | not null | 
 | updated_at  | timestamp | not null | 
+* `user_id` references `Users` table
