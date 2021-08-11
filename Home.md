@@ -1,4 +1,4 @@
-
+Welcome to ArtyGrams Wiki !
 
 
 ##  [Feature List](https://github.com/lemlooma/Artygram/wiki/MVP-Feature-List)
