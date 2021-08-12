@@ -1,5 +1,5 @@
 # Welcome to ArtyGrams Wiki !
-A full-stack application clone of Instagram.
+A full-stack application clone of Instagram focused around artists (Painters, sculptors, photographers, graphic designers, etc.)
 
 ##  [Feature List](https://github.com/lemlooma/Artygram/wiki/MVP-Feature-List)
 
