@@ -16,11 +16,11 @@
 |  ----------| ----------|--------- |
 | following_id    | integer   | not null, Foreign Key |
 | follower_id| integer   | not null, Foreign Key |
-| created_at | timestamp | not null | 
-| updated_at | timestamp | not null |
 
-* `following_id` references `Users` table  
-* `follower_id` references `Users` table
+* `following_id` references `Users` table 
+> many to many relationship [user can follow many users and also have many folowers]
+* `follower_id` references `Users` table 
+> many to many relationship [user can follow many users and also have many folowers]
 
 ## Likes
  
@@ -33,9 +33,10 @@
 | created_at | timestamp | not null | 
 | updated_at | timestamp | not null |
 
-* `user_id` references `Users` table
+* `user_id` references `Users` table 
+> one to many relationship [user can make many likes but a like can only be owned by one user]
 * `post_id` references `Posts` table
-
+> one to many relationship [user can make many post but a post can only be owned by one user]
 
 ## Comments
 | column name | data type | details  |
@@ -47,8 +48,10 @@
 | timestamp    | datetime  | not null | 
 | created_at  | timestamp | not null | 
 | updated_at  | timestamp | not null |
-* `user_id` references `Users` table
+* `user_id` references `Users` table 
+> one to many relationship [user can make many comments but a comment can only be owned by one user]
 * `post_id` references `Posts` table
+> one to many relationship [a post can make have many comments but a comment can only belong to one post]
 
 ## Posts
 | column name | data type | details | 
@@ -60,4 +63,6 @@
 | timestamp    | datetime  | not null | 
 | created_at  | timestamp | not null | 
 | updated_at  | timestamp | not null | 
+
 * `user_id` references `Users` table
+> one to many relationship [user can make many post but a post can only be owned by one user]
