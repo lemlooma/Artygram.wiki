@@ -9,3 +9,9 @@ A full-stack application clone of Instagram focused around artists (Painters, sc
 
 ## [User Stories](https://github.com/lemlooma/Artygram/wiki/User-Stories)
 
+## [Components](https://github.com/lemlooma/Artygram/wiki/Components)
+
+## [Plain State Shape](https://github.com/lemlooma/Artygram/wiki/Plan-State-Shape)
+
+## [Technologies](https://github.com/lemlooma/Artygram/wiki/Technologies)
+
