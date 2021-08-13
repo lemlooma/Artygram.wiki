@@ -1,11 +1,9 @@
-1. Auth
-   - Login Form
-   - Sign Up Form
-   
-2. Splash Page
-
-3. Photo Feed
-   - Navbar
+1. Splash Page
+   - Auth/not logged in
+     - Login Form
+     - Sign Up Form
+   - Photo Feed/logged in  
+     - Navbar
 
 4. User 
    - Profile
