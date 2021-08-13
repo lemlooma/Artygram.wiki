@@ -4,30 +4,30 @@
 * Limit users from liking or commenting when logged out
 * Users cannot access login or sign up while logged in
 
-2. Posts
+2. Followers
+
+* Allow users to follow/unfollow other users 
+* Display number of followers that user has
+* Allow users to see who they are following, Allow users to see who is following them
+
+3. Posts
 
 * Allow users to post images
 * Allow an index view of all of a user's posts
 * Allow users to remove their own posts
 * Allow users to edit their own posts
 
-3. Likes
+4. Likes
 
 * Allow users to like and unlike an image
 * Display like count on each image
 
-4. Comments
+5. Comments
 
 * Display comments
 * Allow users to comment on images
 * Allow users to comment on their images 
 * Allow users to update/delete their own comments
-
-5. Followers
-
-* Allow users to follow/unfollow other users 
-* Display number of followers that user has
-* Allow users to see who they are following, Allow users to see who is following them
 
 6. Photo Feed:
 
