@@ -2,15 +2,18 @@
    - Auth/not logged in
      - Login Form
      - Sign Up Form
+     - Navbar
    - Photo Feed/logged in  
      - Navbar
-
-4. User 
-   - Profile
+2. User 
+   - Profile details 
+     - edit profile  
+   - Create Post 
    - Followers
    - Following
-  
-5. Posts
+   - User specific photo feed 
+     - Update photo/Delete photo 
+     - likes / comments
+4. Upload Post
 
-6. Upload Post 
     
