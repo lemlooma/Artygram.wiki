@@ -36,3 +36,5 @@
 7. Bonus: Add song to a user profile page
 
 * Allow users to add a song of their choice to play on their profile. 
+
+(General order of procedures we will follow)
