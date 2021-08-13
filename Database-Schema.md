@@ -26,17 +26,13 @@
  
 | Column name | data type | details  |
 |  ----------| ----------|--------- |
-| id         | integer   | not null, primary key | 
 | user_id    | integer   | not null,  Foreign Key |
 | post_id    | integer   | not null, Foreign Key |
-| timestamp    | datetime  | not null | 
-| created_at | timestamp | not null | 
-| updated_at | timestamp | not null |
 
 * `user_id` references `Users` table 
-> one to many relationship [user can make many likes but a like can only be owned by one user]
+> many to many relationship [user can make likes on many post]
 * `post_id` references `Posts` table
-> one to many relationship [user can make many post but a post can only be owned by one user]
+> many to many relationship [post can have many likes created by many users]
 
 ## Comments
 | column name | data type | details  |
@@ -49,9 +45,9 @@
 | created_at  | timestamp | not null | 
 | updated_at  | timestamp | not null |
 * `user_id` references `Users` table 
-> one to many relationship [user can make many comments but a comment can only be owned by one user]
+> one to many relationship [user can make many comments but a comment can only belong to one user]
 * `post_id` references `Posts` table
-> one to many relationship [a post can make have many comments but a comment can only belong to one post]
+> one to many relationship [a post can have many comments but a comment can only belong to one post]
 
 ## Posts
 | column name | data type | details | 
